@@ -7,7 +7,7 @@ This terminal is fully rewritten to support Windows, if you want to compile the 
 1. Get the tools:
    make mingw-w64-ucrt-x86_64-gcc unzip
 
-2. Download the source.zip or source.tar.gz and open it.
+2. Download the source.zip or source.tar.gz from distribution folder and open it.
 
 3. Go into the unpacked directory and run the following command to compile:
    make CC=x86_64-w64-mingw32-gcc
